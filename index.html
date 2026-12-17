@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Aplikasi Kasir Minimarket - KASIR V3 | Cuma 500rb</title>
+<title>Aplikasi Kasir Minimarket - KASIR V3 | Mulai 199rb</title>
 <style>
 *{box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
 body{margin:0;background:#f1f5f9;color:#111;padding-bottom:80px}
@@ -11,9 +11,8 @@ header{background:linear-gradient(135deg,#0057a8,#e31837);color:#fff;text-align:
 header h1{font-size:32px;margin:0;line-height:1.2}
 .badge{display:inline-block;background:#fbbf24;color:#000;padding:6px 14px;border-radius:20px;font-weight:bold;font-size:13px;margin-bottom:12px}
 .harga{font-size:42px;font-weight:900;color:#fbbf24;margin:10px 0}
-.harga-coret{text-decoration:line-through;opacity:.7;font-size:18px}
 .btn{display:block;text-align:center;padding:16px;border-radius:14px;font-weight:bold;font-size:18px;text-decoration:none;margin:10px 0}
-.btn-wa{background:#25D366;color:#fff;box-shadow:0 4px 14px rgba(37,211,102,.4)}
+.btn-wa{background:#25D366;color:#fff}
 .btn-demo{background:#fff;color:#0057a8;border:2px solid #0057a8}
 .card{background:#fff;border-radius:16px;padding:20px;margin:16px;box-shadow:0 2px 10px rgba(0,0,0,.08)}
 .card h2{margin-top:0;color:#0057a8}
@@ -22,6 +21,13 @@ header h1{font-size:32px;margin:0;line-height:1.2}
 .fitur b{display:block}.fitur small{color:#64748b}.fitur span{font-size:28px}
 ul{padding-left:20px;line-height:1.8}
 .testi{background:#fef3c7;border-left:5px solid #f59e0b;padding:14px;border-radius:10px;margin:10px 0}
+.paket{border:2px solid #e2e8f0;border-radius:16px;padding:20px;margin:14px 0;text-align:center;position:relative}
+.paket.pro{border:3px solid #e31837;background:#fff7ed;transform:scale(1.02)}
+.paket h3{margin:0;font-size:20px}
+.paket .price{font-size:36px;font-weight:900;color:#0057a8;margin:8px 0}
+.paket.pro .price{color:#e31837}
+.paket ul{text-align:left}
+.label-laris{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:#e31837;color:#fff;padding:6px 16px;border-radius:20px;font-weight:bold;font-size:13px;white-space:nowrap}
 .sticky{position:fixed;bottom:0;left:0;right:0;background:#fff;padding:10px 16px;box-shadow:0 -2px 10px rgba(0,0,0,.15);display:flex;gap:10px;z-index:99}
 .sticky a{flex:1;text-align:center;padding:14px;border-radius:12px;font-weight:bold;text-decoration:none}
 footer{text-align:center;color:#64748b;padding:20px;font-size:13px}
@@ -29,17 +35,19 @@ footer{text-align:center;color:#64748b;padding:20px;font-size:13px}
 </head>
 <body>
 <header>
-<div class="badge">🔥 PROMO UNTUK WARUNG & MINIMARKET</div>
+<div class="badge">🔥 PROMO 10 PEMBELI PERTAMA</div>
 <h1>🏪 APLIKASI KASIR<br>MINIMARKET</h1>
 <p>Scan Barcode, Stok Otomatis, Laporan Shift.<br>Cukup Pake HP Android, Tanpa Komputer Mahal!</p>
-<div class="harga-coret">Rp 1.500.000</div>
-<div class="harga">Rp 500.000</div>
+<div style="text-decoration:line-through;opacity:.7">Mulai Rp 500.000</div>
+<div class="harga">Mulai Rp 199.000</div>
 <p><b>Sekali Bayar, Pake Selamanya!</b><br>Tidak ada biaya bulanan</p>
-<a class="btn btn-wa" href="https://wa.me/6285609830382?text=Halo%20kak,%20saya%20mau%20beli%20Aplikasi%20Kasir%20V3%20500rb" target="_blank">💬 BELI VIA WHATSAPP</a>
+<a class="btn btn-wa" href="https://wa.me/6285609830382?text=Halo%20kak,%20saya%20mau%20tanya%20Aplikasi%20Kasir%20V3%20promo%20199rb" target="_blank">💬 TANYA VIA WHATSAPP</a>
 <a class="btn btn-demo" href="https://rudizulfitri15-svg.github.io/KASIR/" target="_blank">▶️ COBA DEMO GRATIS DULU</a>
 <small>Demo PIN Owner: 1234 | PIN Kasir: 0000</small>
 </header>
+
 <div class="card"><h2>😫 Masih Kasir Manual?</h2><ul><li>Stok sering selisih, gak tau barang hilang kemana</li><li>Kasir ganti shift, uang di laci gak cocok</li><li>Catat omzet di buku, ribet ngitungnya</li><li>Pelanggan antri lama gara-gara hitung manual</li></ul><p><b>KASIR V3 beresin semua itu dari HP kamu.</b></p></div>
+
 <div class="card"><h2>✨ Fitur Lengkap</h2><div class="fitur">
 <div><span>📷</span><b>Scan Barcode</b><small>Pake kamera HP</small></div>
 <div><span>📦</span><b>Stok Otomatis</b><small>Berkurang sendiri</small></div>
@@ -52,13 +60,56 @@ footer{text-align:center;color:#64748b;padding:20px;font-size:13px}
 <div><span>☁️</span><b>Backup Data</b><small>Aman gak hilang</small></div>
 <div><span>🔐</span><b>PIN Owner/Kasir</b><small>Aman dari karyawan</small></div>
 </div></div>
-<div class="card"><h2>🎁 Yang Kamu Dapat</h2><ul><li>✅ Aplikasi Android (APK) siap install</li><li>✅ Dibantu setting nama toko kamu</li><li>✅ Dibantu input barang pertama</li><li>✅ Tutorial pake sampai bisa</li><li>✅ Garansi dibantu kalau ada kendala</li></ul></div>
+
+<div class="card">
+<h2 style="text-align:center">💰 Pilih Paket Kamu</h2>
+<p style="text-align:center;color:#e31837"><b>⚠️ Promo 10 pembeli pertama, setelah itu harga naik!</b></p>
+
+<div class="paket">
+<h3>🥉 STARTER</h3>
+<div class="price">Rp 199rb</div>
+<ul>
+<li>✅ Aplikasi Android (APK)</li>
+<li>✅ Semua fitur kasir lengkap</li>
+<li>✅ Setting nama toko kamu</li>
+<li>✅ Tutorial pake</li>
+</ul>
+<a class="btn" style="background:#e2e8f0;color:#0057a8" href="https://wa.me/6285609830382?text=Halo%20kak,%20saya%20mau%20paket%20STARTER%20199rb" target="_blank">PILIH STARTER</a>
+</div>
+
+<div class="paket pro">
+<div class="label-laris">⭐ PALING LARIS</div>
+<h3>🥈 PRO</h3>
+<div class="price">Rp 349rb</div>
+<ul>
+<li>✅ Semua fitur Starter</li>
+<li>✅ Dibantu input 50 barang pertama</li>
+<li>✅ Dibantu setting printer thermal</li>
+<li>✅ Dibantu sampai bisa transaksi</li>
+</ul>
+<a class="btn btn-wa" href="https://wa.me/6285609830382?text=Halo%20kak,%20saya%20mau%20paket%20PRO%20349rb" target="_blank">💬 PILIH PRO - PALING LARIS</a>
+</div>
+
+<div class="paket">
+<h3>🥇 PREMIUM</h3>
+<div class="price">Rp 500rb</div>
+<ul>
+<li>✅ Semua fitur Pro</li>
+<li>✅ Dibantu input 200 barang</li>
+<li>✅ Garansi dibantu 1 bulan full</li>
+<li>✅ Update gratis selamanya</li>
+</ul>
+<a class="btn" style="background:#0057a8;color:#fff" href="https://wa.me/6285609830382?text=Halo%20kak,%20saya%20mau%20paket%20PREMIUM%20500rb" target="_blank">PILIH PREMIUM</a>
+</div>
+<p style="text-align:center"><small>Semua paket sekali bayar, tidak ada biaya bulanan.</small></p>
+</div>
+
 <div class="card"><h2>⭐ Kata Mereka</h2><div class="testi">"Dulu stok sering kurang, sekarang ketauan semua. Kasir ganti shift juga enak, uang laci cocok terus."<br><b>- Pemilik Warung, Bangka</b></div><div class="testi">"Scan barcode pake HP doang, gak perlu beli alat scan mahal. Antrian jadi cepet."<br><b>- Toko Kelontong</b></div></div>
-<div class="card" style="text-align:center"><h2>Siap Toko Kamu Naik Kelas?</h2><p>Promo 500rb ini terbatas. Harga normal 1,5jt.</p><a class="btn btn-wa" href="https://wa.me/6285609830382?text=Halo%20kak,%20saya%20mau%20beli%20Aplikasi%20Kasir%20V3%20500rb" target="_blank">💬 CHAT WHATSAPP SEKARANG</a></div>
+
 <footer>KASIR V3 - Aplikasi Kasir Minimarket Indonesia<br>Dibuat untuk UMKM Indonesia 🇮🇩</footer>
 <div class="sticky">
 <a href="https://rudizulfitri15-svg.github.io/KASIR/" target="_blank" style="background:#e2e8f0;color:#0057a8">▶️ DEMO</a>
-<a href="https://wa.me/6285609830382?text=Halo%20kak,%20saya%20mau%20beli%20Aplikasi%20Kasir%20V3%20500rb" target="_blank" style="background:#25D366;color:#fff">💬 BELI 500rb</a>
+<a href="https://wa.me/6285609830382?text=Halo%20kak,%20saya%20mau%20tanya%20Aplikasi%20Kasir%20V3" target="_blank" style="background:#25D366;color:#fff">💬 MULAI 199rb</a>
 </div>
 </body>
 </html>
